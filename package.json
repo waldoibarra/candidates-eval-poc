@@ -1,0 +1,23 @@
+{
+  "name": "candidates-eval",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Candidate evaluation workflow using LangGraph.js",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx tsx src/index.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "1.1.36",
+    "@langchain/langgraph": "1.2.6",
+    "@langchain/openrouter": "0.1.8",
+    "dotenv": "17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "25.5.0",
+    "tsx": "4.19.0",
+    "typescript": "6.0.2"
+  }
+}
